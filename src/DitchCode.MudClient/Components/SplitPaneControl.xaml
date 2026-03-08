@@ -1,0 +1,18 @@
+<UserControl x:Class="DitchCode.MudClient.Components.SplitPaneControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:components="clr-namespace:DitchCode.MudClient.Components"
+             mc:Ignorable="d">
+    <Grid Background="Transparent">
+        <Border Grid.Row="0" x:Name="TopPane" BorderBrush="Black" BorderThickness="1">
+            <StackPanel Orientation="Vertical">
+                <Label>
+                    <components:MudTextControl />
+                </Label>
+                <components:MudTextControl />
+            </StackPanel>
+        </Border>
+    </Grid>
+</UserControl>
